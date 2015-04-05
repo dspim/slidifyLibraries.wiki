@@ -1,1 +1,1 @@
-- <Demo.md>
+- [Demo](Demo.md)
